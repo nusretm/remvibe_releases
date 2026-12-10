@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "productId": "app.mtn.launcher",
+  "platform": "windows",
+  "architecture": "x64",
+  "revision": 3,
+  "files": [
+    {
+      "name": "about-en.md",
+      "size": 105,
+      "sha256": "107b35a821b3d71c4228400bdaf885722080476c885821d9028c08305eae7b42"
+    },
+    {
+      "name": "about-tr.md",
+      "size": 119,
+      "sha256": "4059f9c61b0807f1cafa296d675c284f3b17a784203852413f98503fcae34459"
+    },
+    {
+      "name": "agreement-en.md",
+      "size": 288,
+      "sha256": "ecc957983ae450daafbe5dd015690baab3992c22366733dec07286fe92ca9ba9"
+    },
+    {
+      "name": "agreement-tr.md",
+      "size": 284,
+      "sha256": "becf239af734543e5387dce401d28c9c44f0b7514f2a217422c058ab4fd366ca"
+    },
+    {
+      "name": "app_icon.png",
+      "size": 40134,
+      "sha256": "fd846ade836ac0e5792a37743dc02336a3a79a163ee9eea54d667a768cbdfd03"
+    },
+    {
+      "name": "language-en.json",
+      "size": 27,
+      "sha256": "4aec93fa882f8a60ad6d0378b81df46add6f5212b0c34f74ce28dbde441ba090"
+    },
+    {
+      "name": "language-tr.json",
+      "size": 28,
+      "sha256": "122ee537ea04cff1e1c61a09d3a1daad4e04e26ce8ea75faaba66369f1d38b55"
+    },
+    {
+      "name": "welcome-en.md",
+      "size": 175,
+      "sha256": "0816ded26f2bf3aa978428acff02e203a8412aa94b6ad2c7db63bca5449291e5"
+    },
+    {
+      "name": "welcome-tr.md",
+      "size": 182,
+      "sha256": "42f7f750ba0caae3cad08ff2eb55cf57371d9815432357e117497e616916e5a7"
+    },
+    {
+      "name": "installation-windows-x64.json",
+      "size": 1256,
+      "sha256": "19e4f93d6301199ed88b33e0039e907aa78a75313bfe08edca7101b4dd7e7a1a"
+    }
+  ]
+}

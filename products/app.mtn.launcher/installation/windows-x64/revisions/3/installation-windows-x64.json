@@ -1,0 +1,72 @@
+{
+  "agreement": {
+    "files": {
+      "en": "agreement-en.md",
+      "tr": "agreement-tr.md"
+    },
+    "version": "local-trial-2"
+  },
+  "appearance": {
+    "accentColor": "#367B4D",
+    "icon": "app_icon.png"
+  },
+  "application": {
+    "executable": "mtn_launcher_app.exe"
+  },
+  "installation": {
+    "applicationType": "desktop",
+    "directoryName": "MTN Launcher",
+    "scope": "user"
+  },
+  "languages": {
+    "default": "en",
+    "supported": [
+      "en",
+      "tr"
+    ]
+  },
+  "localization": {
+    "en": {
+      "description": ""
+    },
+    "tr": {
+      "description": ""
+    }
+  },
+  "prerequisites": [
+    {
+      "kind": "webView2",
+      "minimumVersion": "120.0.0.0",
+      "required": true
+    },
+    {
+      "kind": "vcRuntimeX64",
+      "minimumVersion": "14.40.33810.0",
+      "required": true
+    }
+  ],
+  "product": {
+    "id": "app.mtn.launcher",
+    "name": "MTN Launcher"
+  },
+  "revision": 3,
+  "schemaVersion": 1,
+  "shortcuts": {
+    "desktop": true,
+    "startMenu": true
+  },
+  "startup": {
+    "arguments": [
+      "--startup"
+    ],
+    "enabled": false
+  },
+  "target": {
+    "architecture": "x64",
+    "platform": "windows"
+  },
+  "uninstall": {
+    "allowUserUninstall": true,
+    "showInInstalledApps": true
+  }
+}
