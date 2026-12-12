@@ -3,7 +3,7 @@
   "productId": "app.mtn.launcher",
   "platform": "windows",
   "architecture": "x64",
-  "version": "0.1.0-dev.7",
-  "releaseSequence": 7,
-  "releaseTag": "app.mtn.launcher-v0.1.0-dev.7"
+  "version": "0.1.0-dev.8",
+  "releaseSequence": 8,
+  "releaseTag": "app.mtn.launcher-v0.1.0-dev.8"
 }
