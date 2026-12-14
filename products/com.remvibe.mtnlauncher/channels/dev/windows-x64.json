@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "productId": "com.remvibe.mtnlauncher",
+  "platform": "windows",
+  "architecture": "x64",
+  "version": "0.1.0-dev.9",
+  "releaseSequence": 1,
+  "releaseTag": "com.remvibe.mtnlauncher-v0.1.0-dev.9"
+}
