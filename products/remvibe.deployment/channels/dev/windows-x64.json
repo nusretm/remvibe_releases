@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "productId": "remvibe.deployment",
+  "platform": "windows",
+  "architecture": "x64",
+  "version": "0.1.0-dev.5",
+  "releaseSequence": 5,
+  "releaseTag": "remvibe.deployment-v0.1.0-dev.5"
+}
