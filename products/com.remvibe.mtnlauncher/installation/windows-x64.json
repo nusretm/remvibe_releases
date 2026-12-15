@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "productId": "com.remvibe.mtnlauncher",
+  "platform": "windows",
+  "architecture": "x64",
+  "revision": 4,
+  "files": [
+    {
+      "name": "about-en.md",
+      "size": 102,
+      "sha256": "ef94e386fe6d5e090b8eea51bbd21af4f9c966e4d9ddf85f3f936cd75d8f67da"
+    },
+    {
+      "name": "about-tr.md",
+      "size": 116,
+      "sha256": "f32acc5a5e64c779a18bd755ce1c3bae07dbe1ffdaba28ef1f4a7974f4468d87"
+    },
+    {
+      "name": "agreement-en.md",
+      "size": 285,
+      "sha256": "c475e21999b378df553c17b02772c196be618f7054deaca127bc2402b05755af"
+    },
+    {
+      "name": "agreement-tr.md",
+      "size": 288,
+      "sha256": "7f5e545aa0e195dca5bb86bc31374a70b47fb68ec7c0bf2a43844738a20bbfe5"
+    },
+    {
+      "name": "app_icon.png",
+      "size": 40134,
+      "sha256": "fd846ade836ac0e5792a37743dc02336a3a79a163ee9eea54d667a768cbdfd03"
+    },
+    {
+      "name": "language-en.json",
+      "size": 24,
+      "sha256": "4484ebcf762fcd696f1e0005aec3c791220d0cc0aafdecc067d96a23b40adbc4"
+    },
+    {
+      "name": "language-tr.json",
+      "size": 25,
+      "sha256": "665956b3b4b95449aa97b7e9f638b9cf36836b95af2ffacc9a8959777456002d"
+    },
+    {
+      "name": "welcome-en.md",
+      "size": 170,
+      "sha256": "4dc2232ac5c87ed62714cab89cb7f351dd0097e132ebc404857b6d8593848c3a"
+    },
+    {
+      "name": "welcome-tr.md",
+      "size": 177,
+      "sha256": "ee9aea8921d2ea4aa955248a03249ef112ddb5bd6052fc9257a82284811564b3"
+    },
+    {
+      "name": "installation-windows-x64.json",
+      "size": 1263,
+      "sha256": "4699bfe0b8709a0e2fad81399c91e9f0f462de97d960c07504ee03073be091f6"
+    }
+  ]
+}
