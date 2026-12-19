@@ -3,7 +3,7 @@
   "productId": "com.remvibe.updatecenter.client",
   "platform": "macos",
   "architecture": "arm64",
-  "version": "0.1.5",
-  "releaseSequence": 6,
-  "releaseTag": "com.remvibe.updatecenter.client-v0.1.5"
+  "version": "0.1.8",
+  "releaseSequence": 9,
+  "releaseTag": "com.remvibe.updatecenter.client-v0.1.8"
 }
