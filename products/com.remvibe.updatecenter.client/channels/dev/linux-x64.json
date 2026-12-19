@@ -3,7 +3,7 @@
   "productId": "com.remvibe.updatecenter.client",
   "platform": "linux",
   "architecture": "x64",
-  "version": "0.1.6",
-  "releaseSequence": 7,
-  "releaseTag": "com.remvibe.updatecenter.client-v0.1.6"
+  "version": "0.1.8",
+  "releaseSequence": 9,
+  "releaseTag": "com.remvibe.updatecenter.client-v0.1.8"
 }
