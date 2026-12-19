@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "productId": "com.remvibe.hukuk",
+  "platform": "windows",
+  "architecture": "x64",
+  "version": "0.1.0-dev.1",
+  "releaseSequence": 1,
+  "releaseTag": "com.remvibe.hukuk-v0.1.0-dev.1"
+}
