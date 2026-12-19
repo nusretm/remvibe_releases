@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "productId": "com.remvibe.hukuk",
+  "platform": "windows",
+  "architecture": "x64",
+  "revision": 1,
+  "files": [
+    {
+      "name": "about-en.md",
+      "size": 108,
+      "sha256": "46b1434b0e644f93ea1c1fdc973396b6d67d919be1af70d2f13179870ce0bb3b"
+    },
+    {
+      "name": "about-tr.md",
+      "size": 106,
+      "sha256": "f68e2e73cdc7944b338e123eea75e120c7e39010e7b55f1e940cb0e7a291313b"
+    },
+    {
+      "name": "agreement-en.md",
+      "size": 286,
+      "sha256": "a5e4977a1cc99f24d26873d99930b0543cdbd37a4036117f8bf386488a2a3b26"
+    },
+    {
+      "name": "agreement-tr.md",
+      "size": 289,
+      "sha256": "42ab96cc8ecc18d9a0b94a63921cd5c15c20f4e67305f3ec70378a67307c0921"
+    },
+    {
+      "name": "app_icon.png",
+      "size": 14804,
+      "sha256": "60a08aadcaba1a0798605f60c8ad8a00c73fe3d5458a4d76f12e26fc08551f1c"
+    },
+    {
+      "name": "language-en.json",
+      "size": 24,
+      "sha256": "4484ebcf762fcd696f1e0005aec3c791220d0cc0aafdecc067d96a23b40adbc4"
+    },
+    {
+      "name": "language-tr.json",
+      "size": 25,
+      "sha256": "665956b3b4b95449aa97b7e9f638b9cf36836b95af2ffacc9a8959777456002d"
+    },
+    {
+      "name": "welcome-en.md",
+      "size": 172,
+      "sha256": "21d0009829fd9bdb0ccd3d0b41a9f08058c9672ad562efd491a835ab7831de72"
+    },
+    {
+      "name": "welcome-tr.md",
+      "size": 179,
+      "sha256": "1727782db3fc2b66cccfc8a2e4d351d0141c1672b06759e35a5895d653b9d0f1"
+    },
+    {
+      "name": "installation-windows-x64.json",
+      "size": 1159,
+      "sha256": "07fd07092ddaa9e3645186c78fb95c7ebd0d324d4e4a1d150e179231ad887fc2"
+    }
+  ]
+}
