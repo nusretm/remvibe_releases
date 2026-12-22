@@ -3,7 +3,7 @@
   "productId": "com.remvibe.hukuk",
   "platform": "windows",
   "architecture": "x64",
-  "version": "0.1.0-dev.3",
-  "releaseSequence": 3,
-  "releaseTag": "com.remvibe.hukuk-v0.1.0-dev.3"
+  "version": "0.1.0-dev.4",
+  "releaseSequence": 4,
+  "releaseTag": "com.remvibe.hukuk-v0.1.0-dev.4"
 }
